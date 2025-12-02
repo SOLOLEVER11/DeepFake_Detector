@@ -1,0 +1,15 @@
+flask
+opencv-python
+tensorflow
+numpy
+matplotlib
+Pillow
+seaborn
+reportlab
+requests
+transformers
+torch
+librosa
+pydub
+google-generativeai
+werkzeug
